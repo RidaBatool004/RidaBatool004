@@ -57,15 +57,37 @@ I am particularly interested in how AI systems retrieve information, how their a
 - **RAG reliability:** retrieval quality, grounding, abstention and evaluation of AI-generated answers.
 - **Data engineering:** distributed processing and pipeline design; my Apache Spark coursework lab processed approximately 4.15 million e-commerce event input lines.
 
-## Technical toolkit
+## Technical stack
 
-| Focus area | Tools and concepts |
-| :--- | :--- |
-| **Applied AI & ML** | Python, scikit-learn, TensorFlow, NLP, LangChain, LangGraph |
-| **RAG & evaluation** | Retrieval, Qdrant, grounding, citations, abstention, automated evaluation |
-| **AI security** | OWASP LLM Top 10, controlled security testing; coursework exposure to Nmap, Metasploit, Burp Suite and Wireshark |
-| **Data engineering & BI** | SQL, SQL Server, PostgreSQL, SQLite, SSIS, SSAS, Power BI, Apache Spark (coursework) |
-| **Backend & MLOps** | FastAPI, Git, Docker Compose, DVC; Prometheus and Grafana in collaborative projects |
+### AI, ML & RAG
+
+<img src="./assets/stack-ai.png" alt="Python, scikit-learn, TensorFlow, LangChain, LangGraph, Qdrant" width="100%" />
+
+Retrieval, grounding, citations, abstention and automated evaluation.
+
+### Backend & Databases
+
+<img src="./assets/stack-backend.png" alt="FastAPI, PostgreSQL, SQLite, SQL Server, SQL" width="100%" />
+
+API development, relational databases and structured queries.
+
+### Data Engineering & BI
+
+<img src="./assets/stack-data.png" alt="Apache Spark, SSIS, SSAS, Power BI" width="100%" />
+
+Academic work in distributed processing, ETL, dimensional modeling and OLAP.
+
+### MLOps & Development Tools
+
+<img src="./assets/stack-mlops.png" alt="Docker Compose, Git, DVC, Prometheus, Grafana" width="100%" />
+
+Versioning and reproducibility; monitoring with Prometheus and Grafana in collaborative projects.
+
+### AI Security & Security Testing
+
+<img src="./assets/stack-security.png" alt="OWASP LLM Top 10, Nmap, Burp Suite, Wireshark, Metasploit" width="100%" />
+
+Controlled LLM security projects; Nmap, Burp Suite, Wireshark and Metasploit were used during my Information Technology course.
 
 ## Experience & activities
 
